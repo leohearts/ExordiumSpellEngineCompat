@@ -1,0 +1,10 @@
+{
+  "text.exordium.setting.spellengine.enabled": "Buffer Spell Engine HUD",
+  "text.exordium.setting.spellengine.enabled.tooltip": "Enable or disable buffering for the Spell Engine HUD",
+  "text.exordium.setting.spellengine.fps": "Spell Engine HUD Max. FPS",
+  "text.exordium.setting.spellengine.fps.tooltip": "The maximum framerate for the Spell Engine HUD, including the cast bar",
+  "text.exordium.setting.spellengine.forceblend": "Force Spell Engine HUD Blend",
+  "text.exordium.setting.spellengine.forceblend.tooltip": "Preserve the alpha blending required while capturing the Spell Engine HUD",
+  "text.exordium.setting.spellengine.forceupdates": "Force Spell Engine HUD Updates",
+  "text.exordium.setting.spellengine.forceupdates.tooltip": "Update the Spell Engine HUD whenever possible within its FPS limit"
+}

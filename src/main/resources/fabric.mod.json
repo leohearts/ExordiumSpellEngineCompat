@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "exordium_spell_engine",
+  "version": "1.1.0",
+  "name": "Exordium Spell Engine Support",
+  "description": "Adds independently configurable Spell Engine HUD buffering to Exordium.",
+  "environment": "client",
+  "license": "MIT",
+  "mixins": [
+    "exordium_spell_engine.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "exordium": ">=1.4.2",
+    "spell_engine": "*"
+  }
+}

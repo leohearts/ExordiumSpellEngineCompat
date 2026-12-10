@@ -1,0 +1,10 @@
+{
+  "text.exordium.setting.spellengine.enabled": "缓冲法术栏",
+  "text.exordium.setting.spellengine.enabled.tooltip": "启用或禁用 Spell Engine 法术栏、施法条和提示的缓冲",
+  "text.exordium.setting.spellengine.fps": "法术栏最大 FPS",
+  "text.exordium.setting.spellengine.fps.tooltip": "Spell Engine HUD 的最大更新帧率，包含施法进度条",
+  "text.exordium.setting.spellengine.forceblend": "强制法术栏混合",
+  "text.exordium.setting.spellengine.forceblend.tooltip": "保持捕获 Spell Engine HUD 所需的透明度混合方式",
+  "text.exordium.setting.spellengine.forceupdates": "强制法术栏更新",
+  "text.exordium.setting.spellengine.forceupdates.tooltip": "在 FPS 限制内尽量检查并更新 Spell Engine HUD"
+}
